@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:18:50.795051+00:00",
+  "updatedAt": "2026-12-16T19:26:57.943406+00:00",
   "currency": "USD",
   "method": "Latest price per seller; arithmetic average of all eligible reviewed sellers including official retail; seven-day freshness; excludes shipping and tax.",
   "sources": [
@@ -2955,7 +2955,7 @@
           "url": "https://perfumebox.com/products/mc-crenor?variant=42131575767194",
           "kind": "discount",
           "checked": "2026-12-16",
-          "stock": false,
+          "stock": true,
           "reviewed": true,
           "matching": true
         }
@@ -9759,7 +9759,7 @@
           "url": "https://perfumebox.com/products/mc-pracea?variant=43911666204826",
           "kind": "discount",
           "checked": "2026-12-16",
-          "stock": true,
+          "stock": false,
           "reviewed": true,
           "matching": true
         }
