@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-27T15:19:43.435410+00:00",
+  "reviewedAt": "2026-12-28T18:59:32.709676+00:00",
   "assessed": 515,
   "technicalRejections": 37,
   "visuallyReviewed": 38,
@@ -2435,7 +2435,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009303",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9303/front_pt.7.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:17.405011+00:00"
+      "screenedAt": "2026-12-28T18:59:29.323592+00:00"
     },
     {
       "sha256": "f7d95ec0b6c38a2a5b4c3189406e1a5cc1c9ce845c193a7c482eacf1bc7850b2",
@@ -2451,7 +2451,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009341",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9341/front_pt.9.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:19.188626+00:00"
+      "screenedAt": "2026-12-28T18:59:30.583305+00:00"
     },
     {
       "id": "obf-8480000231147",
@@ -2507,7 +2507,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009198",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9198/front_pt.8.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:13.956523+00:00"
+      "screenedAt": "2026-12-28T18:59:25.440844+00:00"
     },
     {
       "id": "obf-8480000134370",
@@ -2553,7 +2553,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009204",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9204/front_pt.7.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:14.783291+00:00"
+      "screenedAt": "2026-12-28T18:59:26.203675+00:00"
     },
     {
       "sha256": "f4aff1a65d94b450a7ea3261e96e055aa14cba5d80617da9386571803ae19c5a",
@@ -2585,7 +2585,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009273",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9273/front_pt.6.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:15.523704+00:00"
+      "screenedAt": "2026-12-28T18:59:27.269730+00:00"
     },
     {
       "sha256": "53e3c39dd5720e797d00a3b527c04784b8b4f2eedb062a4d778470c58fbcf6ea",
@@ -2601,7 +2601,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009334",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9334/front_pt.6.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:18.104736+00:00"
+      "screenedAt": "2026-12-28T18:59:29.993772+00:00"
     },
     {
       "sha256": "c467a8a38c3c0d5cc1d59b1f2763e0c10c5a6de59ab40be06422d7f4f5b6a99a",
@@ -2649,7 +2649,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009280",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9280/front_pt.6.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:16.492503+00:00"
+      "screenedAt": "2026-12-28T18:59:28.402566+00:00"
     },
     {
       "sha256": "bb724f2e33df56fc5c34e76256d140c017da0f747a4d26c8bb304c530b981d80",
@@ -2727,7 +2727,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009181",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9181/front_pt.7.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:13.136439+00:00"
+      "screenedAt": "2026-12-28T18:59:24.656342+00:00"
     },
     {
       "sha256": "d06f7bf07a09653049dbe3558ff267021fe86a8200114c6db39030162b110862",
@@ -2967,7 +2967,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009969",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9969/front_pt.7.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-14T15:03:13.107082+00:00"
+      "screenedAt": "2026-12-28T18:59:32.707987+00:00"
     },
     {
       "sha256": "7866f0d6fbc574a510290db033e89999eb125a2140e0c50b0696a39e5c42a1f8",
@@ -2997,7 +2997,7 @@
       "sourceUrl": "https://world.openbeautyfacts.org/product/8402001009822",
       "sourceImageUrl": "https://images.openbeautyfacts.org/images/products/840/200/100/9822/front_pt.7.full.jpg",
       "status": "pending_visual_review",
-      "screenedAt": "2026-11-13T16:20:19.831934+00:00"
+      "screenedAt": "2026-12-28T18:59:31.515113+00:00"
     },
     {
       "sha256": "a1659efadbd71d16f88441f5137815f3647c40acb383da65d1469a8c6b98f13e",
